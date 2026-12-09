@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Universe ✨</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background">
+        <div class="cloud cloud1"></div>
+        <div class="cloud cloud2"></div>
+        <div class="cloud cloud3"></div>
+    </div>
+
+    <nav>
+        <div class="logo">✧ A Little Universe</div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#wishes">Wishes</a>
+            <a href="#surprise">Surprise</a>
+            <a href="#music">Music</a>
+            <a href="#cake">Cake</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="moon"></div>
+
+        <p class="eyebrow">A SPECIAL DAY FOR SOMEONE SPECIAL</p>
+
+        <h1>Today, the universe<br>celebrates you.</h1>
+
+        <p class="hero-description">
+            A little world filled with happiness, magic,
+            beautiful wishes and wonderful surprises.
+        </p>
+
+        <a href="#wishes" class="main-button">
+            Enter Your Universe ✨
+        </a>
+
+        <div class="scroll-text">SCROLL TO EXPLORE ↓</div>
+
+    </section>
+
+
+    <!-- WISHES SECTION -->
+
+    <section id="wishes" class="section">
+
+        <p class="eyebrow">26 LITTLE SURPRISES</p>
+
+        <h2>26 Wishes For You</h2>
+
+        <p class="description">
+            Every card carries a little wish.
+            Open them one by one.
+        </p>
+
+        <div class="wishes-grid" id="wishesGrid"></div>
+
+    </section>
+
+
+    <!-- SURPRISE SECTION -->
+
+    <section id="surprise" class="section">
+
+        <p class="eyebrow">A LITTLE MAGIC</p>
+
+        <h2>Your Happiness Machine</h2>
+
+        <p class="description">
+            Click the button and let the universe
+            surprise you.
+        </p>
+
+        <div class="surprise-box">
+
+            <div class="gift-icon">🎁</div>
+
+            <h3 id="surpriseText">
+                You deserve beautiful things.
+            </h3>
+
+            <button class="main-button" id="surpriseButton">
+                Surprise Me ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- MUSIC SECTION -->
+
+    <section id="music" class="section">
+
+        <p class="eyebrow">BIRTHDAY RADIO</p>
+
+        <h2>Four Songs, Four Little Moments</h2>
+
+        <p class="description">
+            A little soundtrack for your special day.
+        </p>
+
+        <div class="music-grid">
+
+            <div class="music-card">
+                <div class="music-icon">🎵</div>
+                <h3>How you sound</h3>
+                <audio controls src="assets/song-1.mpeg"></audio>
+            </div>
+
+            <div class="music-card">
+                <div class="music-icon">🎶</div>
+                <h3>Something i wanna say</h3>
+                <audio controls src="assets/song-2.mpeg"></audio>
+            </div>
+
+            <div class="music-card">
+                <div class="music-icon">🌷</div>
+                <h3>If You Ever Feel It Is Too Late</h3>
+                <audio controls src="assets/song-3.mpeg"></audio>
+            </div>
+
+            <div class="music-card">
+                <div class="music-icon">✨</div>
+                <h3>My Favourite Song</h3>
+                <audio controls src="assets/song-4.mp3"></audio>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CAKE SECTION -->
+
+    <section id="cake" class="section">
+
+        <p class="eyebrow">MAKE A WISH</p>
+
+        <h2>Your Birthday Cake 🎂</h2>
+
+        <p class="description">
+            Close your eyes, make a wish
+            and tap the candle.
+        </p>
+
+        <div class="cake-container">
+
+            <div class="cake" id="cake">
+
+                <div class="flame" id="flame"></div>
+
+                <div class="candle"></div>
+
+                <div class="icing"></div>
+
+                <div class="cake-body"></div>
+
+                <div class="plate"></div>
+
+            </div>
+
+            <p id="cakeMessage">
+                Tap the candle to make your wish ✨
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL SECTION -->
+
+    <section class="final-section">
+
+        <div class="final-card">
+
+            <div class="final-stars">✧ ✨ ✧</div>
+
+            <p class="eyebrow">ONE LAST THING</p>
+
+            <h2>May your world always be beautiful.</h2>
+
+            <p>
+                May this new chapter bring you endless
+                happiness, wonderful opportunities,
+                peaceful mornings, exciting adventures
+                and countless reasons to smile.
+
+                <br><br>
+
+                Keep dreaming. Keep growing.
+                Keep shining.
+
+                <br><br>
+
+                Happy Birthday! 💗
+            </p>
+
+            <button class="main-button" id="celebrateButton">
+                Celebrate! 🎉
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+        Made with a little magic and lots of good wishes ✨
+    </footer>
+
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
